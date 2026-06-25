@@ -1,0 +1,2 @@
+gcc -O2 thread_sum.c -o thread_sum -lpthread
+./thread_sum
